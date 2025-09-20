@@ -1,0 +1,17 @@
+{
+  "name": "testandonpm",
+  "version": "1.0.0",
+  "description": "testando",
+  "main": "main.js",
+  "scripts": {
+    "test": "t"
+  },
+  "author": "Petrolbras",
+  "license": "ISC",
+  "dependencies": {
+    "moment": "^2.30.1"
+  },
+  "devDependencies": {
+    "vite": "^7.1.6"
+  }
+}
